@@ -19,6 +19,6 @@ RUN curl -L \
   && rm -f /tmp/oc-mirror.tar.gz
 
 # Verify binary exists
-RUN oc-mirror version
+RUN oc-mirror --version --v2
 
 WORKDIR /workspace
